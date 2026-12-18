@@ -1,0 +1,26 @@
+AYUMAP AI - CLINICAL DASHBOARD LAYOUT UPDATE
+
+What changed
+- The New Clinical Encounter and Recent Clinical Visits panels now appear side by side on wider screens.
+- The encounter form uses a compact three-column layout on desktop.
+- The recent-visits table stays inside its panel and can scroll horizontally if the screen is too narrow.
+- On smaller screens, the panels stack vertically for readability.
+- Existing Flask routes, database models, terminology engine, multilingual scripts, patient registration, and PDF report route were left unchanged.
+
+Run on Windows PowerShell
+1. Extract this ZIP file.
+2. Open PowerShell in the extracted medical-terminology-mapper folder.
+3. Create a virtual environment if you do not already have one:
+   py -3.12 -m venv .venv
+4. Activate it:
+   .\.venv\Scripts\Activate.ps1
+5. Install dependencies:
+   python -m pip install -r requirements.txt
+6. Start the application:
+   python run.py
+   If run.py is not present in your copy, use:
+   python app.py
+7. Open the local address printed in the terminal (usually http://127.0.0.1:5000/dashboard).
+
+Note
+The Python syntax check passed. The automated test suite could not be run in this build environment because Flask is not installed here. Install requirements in your virtual environment and run `python test_system.py` to run the project's tests locally. Use fictional patient data for demonstrations; this project is not a certified clinical decision-support system.

@@ -1,0 +1,328 @@
+/* ==============================================================
+   AI-Assisted NAMASTE & ICD-11 TM2 Terminology Mapping Portal
+   Healthcare Theme: Clinical Ocean Blue, Emerald Green, Pure White
+   ============================================================== */
+
+:root {
+  --portal-primary: #0284c7;       /* Clinical Sky / Ocean Blue */
+  --portal-primary-dark: #0369a1;  /* Deep Navy-Blue */
+  --portal-primary-light: #e0f2fe; /* Light Ice Blue */
+  
+  --portal-success: #10b981;       /* Clinical Emerald Green */
+  --portal-success-light: #d1fae5;
+  --portal-success-dark: #047857;
+
+  --portal-warning: #f59e0b;       /* Amber / Orange Alert */
+  --portal-warning-light: #fef3c7;
+  --portal-warning-dark: #b45309;
+
+  --portal-danger: #ef4444;        /* Crimson Red */
+  --portal-danger-light: #fee2e2;
+  --portal-danger-dark: #b91c1c;
+
+  --portal-bg: #f8fafc;            /* Clean Medical Slate White */
+  --portal-card-bg: #ffffff;
+  --portal-text: #0f172a;          /* Midnight Slate Text */
+  --portal-text-muted: #64748b;    /* Secondary Slate Text */
+  --portal-border: #e2e8f0;        /* Subtle Border */
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--portal-bg);
+  color: var(--portal-text);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header & Navigation Bar */
+.portal-navbar {
+  background: #ffffff;
+  border-bottom: 2px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.portal-brand-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, #0284c7 0%, #10b981 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.25);
+}
+
+.portal-title {
+  font-weight: 700;
+  font-size: 1.22rem;
+  color: var(--portal-text);
+  line-height: 1.3;
+}
+
+.portal-subtitle {
+  font-size: 0.82rem;
+  color: var(--portal-text-muted);
+}
+
+/* Language Selector Pills */
+.lang-selector-btn {
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1.5px solid #cbd5e1;
+  background: white;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-selector-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.lang-selector-btn.active {
+  background: var(--portal-primary);
+  border-color: var(--portal-primary);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);
+}
+
+/* Card Styling */
+.portal-card {
+  background: var(--portal-card-bg);
+  border: 1px solid var(--portal-border);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  margin-bottom: 1.5rem;
+}
+
+.portal-card-header {
+  padding: 1.15rem 1.4rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--portal-border);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portal-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--portal-text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.portal-card-body {
+  padding: 1.4rem;
+}
+
+/* Quick Pick Pills */
+.sample-chip {
+  display: inline-flex;
+  align-items: center;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.sample-chip:hover {
+  background: var(--portal-primary-light);
+  border-color: var(--portal-primary);
+  color: var(--portal-primary-dark);
+}
+
+/* Buttons */
+.btn-portal-primary {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);
+  transition: all 0.2s;
+}
+
+.btn-portal-primary:hover {
+  background: linear-gradient(135deg, #0369a1 0%, #075985 100%);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.35);
+}
+
+.btn-portal-success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);
+}
+
+.btn-portal-success:hover {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: #ffffff;
+}
+
+/* Status Indicators */
+.status-pill-green {
+  background: var(--portal-success-light);
+  color: var(--portal-success-dark);
+  border: 1px solid #a7f3d0;
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-pill-orange {
+  background: var(--portal-warning-light);
+  color: var(--portal-warning-dark);
+  border: 1px solid #fde68a;
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-pill-red {
+  background: var(--portal-danger-light);
+  color: var(--portal-danger-dark);
+  border: 1px solid #fecaca;
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Confidence Progress Bar */
+.confidence-meter-container {
+  height: 14px;
+  background-color: #e2e8f0;
+  border-radius: 7px;
+  overflow: hidden;
+  position: relative;
+}
+
+.confidence-bar {
+  height: 100%;
+  border-radius: 7px;
+  transition: width 0.6s ease;
+}
+
+.confidence-bar.green {
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+}
+
+.confidence-bar.orange {
+  background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+}
+
+.confidence-bar.red {
+  background: linear-gradient(90deg, #ef4444 0%, #dc2626 100%);
+}
+
+/* Explanation Box */
+.explanation-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--portal-primary);
+  padding: 1.1rem;
+  border-radius: 6px;
+  margin-top: 0.75rem;
+}
+
+.explanation-text {
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #1e293b;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Confidence Note Box */
+.confidence-note-box {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-size: 0.88rem;
+  color: #166534;
+}
+
+/* Verified Codes Chips */
+.code-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.code-chip-namaste {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+
+.code-chip-icd11 {
+  background: #dcfce7;
+  color: #15803d;
+  border-color: #bbf7d0;
+}
+
+.code-chip-biomed {
+  background: #f3e8ff;
+  color: #7e22ce;
+  border-color: #e9d5ff;
+}
+
+/* Notice Banner */
+.portal-notice-banner {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+  border-radius: 10px;
+  padding: 0.85rem 1.2rem;
+  font-size: 0.88rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Toast Notifications */
+.portal-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2000;
+  min-width: 280px;
+}
+
